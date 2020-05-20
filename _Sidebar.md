@@ -23,6 +23,7 @@
   - Validation
   - Task Execution and Scheduling
   - Testing
+- Spring REST Docs
 
 AWS
 - Signed URL
@@ -30,5 +31,6 @@ AWS
   - CloudFront
 - KMS
 
-3rd party library
+ETC
 - Lombok
+- Git Command
